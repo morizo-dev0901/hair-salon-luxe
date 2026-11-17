@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>hair salon LUXE | 完全個室のプライベートサロン</title>
+  <meta name="description" content="hair salon LUXE(ヘアサロン リュクス)は、完全個室・オーガニック製品使用・駅徒歩3分のプライベート美容室です。あなただけの時間を、美しく。ご予約・お問い合わせはWebフォームから。">
+
+  <!-- OGP(URL・画像は公開時に差し替え) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="hair salon LUXE">
+  <meta property="og:title" content="hair salon LUXE | 完全個室のプライベートサロン">
+  <meta property="og:description" content="完全個室・オーガニック製品使用・駅徒歩3分。あなただけの時間を、美しく。">
+  <meta property="og:locale" content="ja_JP">
+  <!-- <meta property="og:url" content="https://example.com/"> -->
+  <!-- <meta property="og:image" content="https://example.com/images/ogp.jpg"> -->
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Noto+Sans+JP:wght@400;500&family=Noto+Serif+JP:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== 1. ヘッダー ===== -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#hero" class="header__logo" aria-label="hair salon LUXE ページ先頭へ">
+        <span class="header__logo-sub">hair salon</span>
+        <span class="header__logo-main">LUXE</span>
+      </a>
+
+      <button class="header__toggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="global-nav">
+        <span class="header__toggle-bar"></span>
+        <span class="header__toggle-bar"></span>
+        <span class="header__toggle-bar"></span>
+      </button>
+
+      <nav class="nav" id="global-nav" aria-label="グローバルナビゲーション">
+        <ul class="nav__list">
+          <li><a href="#concept" class="nav__link">Concept</a></li>
+          <li><a href="#menu" class="nav__link">Menu</a></li>
+          <li><a href="#stylist" class="nav__link">Stylist</a></li>
+          <li><a href="#contact" class="btn btn--small nav__reserve">ご予約</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== 2. ファーストビュー ===== -->
+    <!-- 背景は css/style.css の .hero で指定(写真に差し替え可能) -->
+    <section class="hero" id="hero" aria-label="メインビジュアル">
+      <div class="hero__content">
+        <p class="hero__en">Private Hair Salon</p>
+        <h1 class="hero__title">あなただけの時間を、<br class="sp-only">美しく。</h1>
+        <p class="hero__lead">完全個室で過ごす、心ほどけるひととき。</p>
+        <a href="#contact" class="btn">ご予約はこちら</a>
+      </div>
+      <a href="#concept" class="hero__scroll" aria-label="コンセプトへスクロール">Scroll</a>
+    </section>
+
+    <!-- ===== 3. コンセプト・特徴 ===== -->
+    <section class="section concept" id="concept">
+      <div class="container">
+        <h2 class="section__title fade-in">
+          <span class="section__title-en">Concept</span>
+          <span class="section__title-ja">コンセプト</span>
+        </h2>
+
+        <p class="concept__text fade-in">
+          hair salon LUXEは、お客様おひとりおひとりのための小さなプライベートサロンです。<br class="pc-only">周りを気にせず過ごせる個室で、髪と頭皮にやさしいオーガニック製品を使い、<br class="pc-only">丁寧なカウンセリングから仕上がりまで、ひとりのスタイリストが責任をもって担当します。
+        </p>
+
+        <ul class="features">
+          <li class="feature-card fade-in">
+            <span class="feature-card__num">01</span>
+            <h3 class="feature-card__title">完全個室の<br>プライベート空間</h3>
+            <p class="feature-card__text">施術はすべて個室で行います。他のお客様の目を気にすることなく、ご自宅のようにリラックスしてお過ごしいただけます。</p>
+          </li>
+          <li class="feature-card fade-in">
+            <span class="feature-card__num">02</span>
+            <h3 class="feature-card__title">オーガニック製品<br>使用</h3>
+            <p class="feature-card__text">シャンプーやカラー剤には、髪と頭皮へのやさしさにこだわったオーガニック製品を厳選。敏感肌の方も安心してご相談ください。</p>
+          </li>
+          <li class="feature-card fade-in">
+            <span class="feature-card__num">03</span>
+            <h3 class="feature-card__title">駅徒歩3分の<br>好アクセス</h3>
+            <p class="feature-card__text">最寄り駅から徒歩3分。お仕事帰りやお買い物のついでにも、気軽にお立ち寄りいただけます。</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== 4. メニュー・料金表 ===== -->
+    <section class="section menu" id="menu">
+      <div class="container container--narrow">
+        <h2 class="section__title fade-in">
+          <span class="section__title-en">Menu</span>
+          <span class="section__title-ja">メニュー・料金</span>
+        </h2>
+
+        <!-- 価格・所要時間は仮の値 -->
+        <ul class="menu-list fade-in">
+          <li class="menu-item">
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">カット</h3>
+              <p class="menu-item__price">¥6,600</p>
+            </div>
+            <p class="menu-item__desc">骨格や髪質、ライフスタイルに合わせて扱いやすいスタイルに。</p>
+            <p class="menu-item__time">所要時間 約60分</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">カラー</h3>
+              <p class="menu-item__price">¥8,800<span class="menu-item__from">〜</span></p>
+            </div>
+            <p class="menu-item__desc">オーガニックカラー剤で、透明感のある色味をやさしく。</p>
+            <p class="menu-item__time">所要時間 約90分</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">パーマ</h3>
+              <p class="menu-item__price">¥9,900<span class="menu-item__from">〜</span></p>
+            </div>
+            <p class="menu-item__desc">ダメージを抑えた薬剤で、自然でやわらかな動きをプラス。</p>
+            <p class="menu-item__time">所要時間 約120分</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">トリートメント</h3>
+              <p class="menu-item__price">¥4,400</p>
+            </div>
+            <p class="menu-item__desc">髪の内側から補修し、まとまりとツヤのある質感へ。</p>
+            <p class="menu-item__time">所要時間 約30分</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__head">
+              <h3 class="menu-item__name">ヘッドスパ</h3>
+              <p class="menu-item__price">¥5,500</p>
+            </div>
+            <p class="menu-item__desc">頭皮をすっきり整えながら、心身ともに深くリラックス。</p>
+            <p class="menu-item__time">所要時間 約45分</p>
+          </li>
+        </ul>
+
+        <ul class="menu__notes">
+          <li>※表示価格はすべて税込です。</li>
+          <li>※髪の長さにより料金が変わる場合があります。</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== 5. スタイリスト紹介 ===== -->
+    <section class="section stylist" id="stylist">
+      <div class="container">
+        <h2 class="section__title fade-in">
+          <span class="section__title-en">Stylist</span>
+          <span class="section__title-ja">スタイリスト紹介</span>
+        </h2>
+
+        <!-- 人物情報は仮のもの -->
+        <article class="stylist-card fade-in">
+          <div class="stylist-card__photo">
+            <!-- 写真差し替え時: <img src="images/stylist-owner.webp" alt="オーナースタイリスト 森川 彩の写真" width="600" height="750" loading="lazy"> -->
+            <div class="stylist-card__placeholder" role="img" aria-label="オーナースタイリストの写真(準備中)">
+              <span>Photo</span>
+            </div>
+          </div>
+          <div class="stylist-card__body">
+            <p class="stylist-card__role">Owner Stylist / オーナースタイリスト</p>
+            <h3 class="stylist-card__name">
+              森川 彩
+              <span class="stylist-card__name-en">Aya Morikawa</span>
+            </h3>
+            <dl class="stylist-card__info">
+              <div class="stylist-card__row">
+                <dt>経歴</dt>
+                <dd>都内有名サロンで12年間勤務し、店長を経験。2020年に hair salon LUXE をオープン。</dd>
+              </div>
+              <div class="stylist-card__row">
+                <dt>得意なスタイル</dt>
+                <dd>ナチュラルなボブ、透明感カラー、大人のやわらかパーマ</dd>
+              </div>
+            </dl>
+            <blockquote class="stylist-card__message">
+              <p>「髪がきれいになると、毎日が少し楽しくなる」。そんな変化をお届けできるよう、おひとりおひとりのお悩みやご希望にじっくり向き合います。どうぞお気軽にご相談ください。</p>
+            </blockquote>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== 6. お問い合わせ・ご予約フォーム ===== -->
+    <section class="section contact" id="contact">
+      <div class="container container--narrow">
+        <h2 class="section__title fade-in">
+          <span class="section__title-en">Contact</span>
+          <span class="section__title-ja">ご予約・お問い合わせ</span>
+        </h2>
+
+        <div class="contact__box fade-in">
+          <p class="contact__lead">ご予約・お問い合わせは下記フォームより承ります。<br class="pc-only">後ほど担当者よりご連絡いたします。</p>
+
+          <form class="form" id="contact-form" novalidate>
+
+            <!-- お問い合わせ種別 -->
+            <fieldset class="form__group" data-field="type">
+              <legend class="form__label">お問い合わせ種別<span class="form__required">必須</span></legend>
+              <div class="form__options">
+                <label class="form__choice">
+                  <input type="radio" name="type" value="reserve" checked>
+                  <span>ご予約</span>
+                </label>
+                <label class="form__choice">
+                  <input type="radio" name="type" value="inquiry">
+                  <span>お問い合わせ</span>
+                </label>
+              </div>
+            </fieldset>
+
+            <!-- お名前 -->
+            <div class="form__group" data-field="name">
+              <label class="form__label" for="name">お名前<span class="form__required">必須</span></label>
+              <input class="form__input" type="text" id="name" name="name" autocomplete="name" placeholder="例)山田 花子" aria-describedby="name-error">
+              <p class="form__error" id="name-error" aria-live="polite"></p>
+            </div>
+
+            <!-- フリガナ -->
+            <div class="form__group" data-field="kana">
+              <label class="form__label" for="kana">フリガナ<span class="form__optional">任意</span></label>
+              <input class="form__input" type="text" id="kana" name="kana" placeholder="例)ヤマダ ハナコ">
+            </div>
+
+            <!-- メールアドレス -->
+            <div class="form__group" data-field="email">
+              <label class="form__label" for="email">メールアドレス<span class="form__required">必須</span></label>
+              <input class="form__input" type="email" id="email" name="email" autocomplete="email" inputmode="email" placeholder="例)example@luxe.jp" aria-describedby="email-error">
+              <p class="form__error" id="email-error" aria-live="polite"></p>
+            </div>
+
+            <!-- 電話番号 -->
+            <div class="form__group" data-field="tel">
+              <label class="form__label" for="tel">電話番号<span class="form__required">必須</span></label>
+              <input class="form__input" type="tel" id="tel" name="tel" autocomplete="tel" inputmode="tel" placeholder="例)090-1234-5678" aria-describedby="tel-error">
+              <p class="form__error" id="tel-error" aria-live="polite"></p>
+            </div>
+
+            <!-- ここから予約時のみ表示 -->
+            <div class="form__reserve" id="reserve-fields">
+
+              <!-- 希望メニュー -->
+              <fieldset class="form__group" data-field="menu" aria-describedby="menu-error">
+                <legend class="form__label">希望メニュー<span class="form__required">必須</span><span class="form__note">(複数選択可)</span></legend>
+                <div class="form__options form__options--wrap">
+                  <label class="form__choice"><input type="checkbox" name="menu" value="カット"><span>カット</span></label>
+                  <label class="form__choice"><input type="checkbox" name="menu" value="カラー"><span>カラー</span></label>
+                  <label class="form__choice"><input type="checkbox" name="menu" value="パーマ"><span>パーマ</span></label>
+                  <label class="form__choice"><input type="checkbox" name="menu" value="トリートメント"><span>トリートメント</span></label>
+                  <label class="form__choice"><input type="checkbox" name="menu" value="ヘッドスパ"><span>ヘッドスパ</span></label>
+                </div>
+                <p class="form__error" id="menu-error" aria-live="polite"></p>
+              </fieldset>
+
+              <!-- 第1希望日時 -->
+              <fieldset class="form__group" data-field="date1">
+                <legend class="form__label">第1希望日時<span class="form__required">必須</span></legend>
+                <div class="form__datetime">
+                  <div class="form__datetime-item">
+                    <label class="form__sublabel" for="date1">日付</label>
+                    <input class="form__input js-date" type="date" id="date1" name="date1" aria-describedby="date1-error">
+                  </div>
+                  <div class="form__datetime-item">
+                    <label class="form__sublabel" for="time1">時間帯</label>
+                    <select class="form__input form__select js-time" id="time1" name="time1" aria-describedby="date1-error">
+                      <option value="">選択してください</option>
+                    </select>
+                  </div>
+                </div>
+                <p class="form__error" id="date1-error" aria-live="polite"></p>
+              </fieldset>
+
+              <!-- 第2希望日時 -->
+              <fieldset class="form__group" data-field="date2">
+                <legend class="form__label">第2希望日時<span class="form__optional">任意</span></legend>
+                <div class="form__datetime">
+                  <div class="form__datetime-item">
+                    <label class="form__sublabel" for="date2">日付</label>
+                    <input class="form__input js-date" type="date" id="date2" name="date2" aria-describedby="date2-error">
+                  </div>
+                  <div class="form__datetime-item">
+                    <label class="form__sublabel" for="time2">時間帯</label>
+                    <select class="form__input form__select js-time" id="time2" name="time2" aria-describedby="date2-error">
+                      <option value="">選択してください</option>
+                    </select>
+                  </div>
+                </div>
+                <p class="form__error" id="date2-error" aria-live="polite"></p>
+              </fieldset>
+            </div>
+            <!-- ここまで予約時のみ表示 -->
+
+            <!-- ご要望・ご質問 -->
+            <div class="form__group" data-field="message">
+              <label class="form__label" for="message">
+                ご要望・ご質問<span class="form__required" id="message-required" hidden>必須</span><span class="form__optional" id="message-optional">任意</span>
+              </label>
+              <textarea class="form__input form__textarea" id="message" name="message" rows="5" placeholder="ご希望のスタイルやお悩みなど、お気軽にご記入ください。" aria-describedby="message-error"></textarea>
+              <p class="form__error" id="message-error" aria-live="polite"></p>
+            </div>
+
+            <!-- 個人情報の取り扱いへの同意 -->
+            <div class="form__group form__group--agree" data-field="agree">
+              <label class="form__choice form__choice--agree">
+                <input type="checkbox" id="agree" name="agree" aria-describedby="agree-error">
+                <span><a href="#" class="form__link">個人情報の取り扱い</a>に同意する<span class="form__required">必須</span></span>
+              </label>
+              <p class="form__error" id="agree-error" aria-live="polite"></p>
+            </div>
+
+            <div class="form__submit">
+              <button type="submit" class="btn btn--wide">送信する</button>
+            </div>
+          </form>
+
+          <!-- 送信完了メッセージ -->
+          <div class="form__complete" id="form-complete" hidden tabindex="-1">
+            <p class="form__complete-title">Thank you</p>
+            <p>送信しました。<br>お問い合わせありがとうございます。<br>内容を確認のうえ、担当者よりご連絡いたします。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== 7. フッター ===== -->
+  <!-- 店舗情報は仮のもの -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <a href="#hero" class="footer__logo">
+            <span class="header__logo-sub">hair salon</span>
+            <span class="header__logo-main">LUXE</span>
+          </a>
+          <a href="https://www.instagram.com/" class="footer__sns" target="_blank" rel="noopener noreferrer" aria-label="Instagram(新しいタブで開きます)">
+            <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false">
+              <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.6"/>
+              <circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.6"/>
+              <circle cx="17.3" cy="6.7" r="1.1" fill="currentColor"/>
+            </svg>
+          </a>
+        </div>
+
+        <dl class="footer__info">
+          <div class="footer__row">
+            <dt>住所</dt>
+            <dd>〒150-0000 東京都渋谷区〇〇1-2-3 LUXEビル2F</dd>
+          </div>
+          <div class="footer__row">
+            <dt>アクセス</dt>
+            <dd>〇〇駅 東口を出て右へ、大通り沿いに直進して徒歩3分。1階にカフェのある白いビルの2階です。</dd>
+          </div>
+          <div class="footer__row">
+            <dt>営業時間</dt>
+            <dd>10:00〜19:00</dd>
+          </div>
+          <div class="footer__row">
+            <dt>定休日</dt>
+            <dd>毎週火曜日</dd>
+          </div>
+          <div class="footer__row">
+            <dt>電話番号</dt>
+            <dd><a href="tel:0300000000" class="footer__tel">03-0000-0000</a></dd>
+          </div>
+        </dl>
+      </div>
+      <p class="footer__copy"><small>&copy; hair salon LUXE</small></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
